@@ -1,0 +1,93 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/hai.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. One full-body original playable character portrait for a detailed retro pixel horror game. Name Hai (no text in the image). A slender mysterious adult, dressed in gothic all-black clothing: a long heavy black hooded cloak with layered folds, a loose dark shirt, black fitted trousers, substantial black lace-up boots and black leather gloves. Entire face concealed by an entirely matte PURE BLACK plague-doctor bird-beak mask under the hood. Eye lenses are black, NO visible skin or eyes, no glowing marks, no face visible. Subtle charcoal gray edge light makes the black shapes readable. Quiet neutral standing pose, arms relaxed with empty hands. Atmospheric serious gothic style, natural adult proportions similar to a slender long-haired anime game protagonist, not chibi. Crisp deliberate highly detailed Doom-era pixel clusters, limited cool gray-black palette. Full head, beak and both boots within frame, transparent padding. No weapons, no background, no text, no labels or borders. Actual transparent background.",
+      "generated_file": "exec-11c1103e-45b9-4a1b-aa33-8dbcc3b666c1.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/hai_actions.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. Transparent first-person animation atlas for an original gothic plague-doctor character. EXACTLY THREE columns THREE rows of equal WIDE landscape cells, overall 2:1 landscape composition. Only two hands and forearms, opaque pure-black leather gloves with charcoal highlights, loose BLACK cloak sleeves with fine fabric folds, no skin. Same costume and natural anatomy across all nine frames. Frame1 upper left: relaxed idle hands entering bottom left and right, open center. Frame2 upper middle: left palm turned upward and right fingers drawing an invisible circle above it, a time-rewind gesture. Frame3 upper right: both hands sweeping backward toward camera, ending the rewind gesture. Frame4 middle left: forearms crossing in a firm defensive X with back of gloves toward camera. Frame5 middle middle: same braced guard, wrists tightened and slightly closer to camera. Frame6 middle right: hands spread apart at lower center preparing to clap. Frame7 bottom left: palms meet in a single clap at lower center. Frame8 bottom middle: both open palms braced downward on an invisible floor, a fallen first-person pose. Frame9 bottom right: arms press down to stand up, hands sliding toward lower corners. No objects, weapon, animal, face, torso, legs, backdrop or glowing magical effects. Crisp detailed retro pixel art. Keep upper half and center of cells mostly empty. Actual zero-alpha transparent background, no labels or cell borders.",
+      "generated_file": "exec-33475209-966a-4b90-a544-b4557857aa62.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/run_teio.png",
+      "mode": "generate",
+      "references": [
+        "assets/hands_teio.png"
+      ],
+      "prompt": "Use case: stylized-concept. Input is only the costume identity reference for Tokai Teio: LEFT hand dark purple glove, RIGHT hand white glove, blue cuffs with gold diamond lacing, white/blue sleeves. Create a first-person running-arm animation atlas, EXACTLY TWO columns TWO rows, four equal WIDE landscape cells, overall 2:1 image. Frame1 left arm bent forward at lower left with a loosely clenched fist, right arm swinging backward low at right. Frame2 both elbows passing midway. Frame3 right white-gloved fist forward lower right, left purple glove backward low left. Frame4 arms pass midway back toward frame1. Natural vigorous running arm pump, no weapon or body shown, centered empty view of the scene. Clear consistent glove colors and costume, crisp detailed retro pixel art. Only hands and forearms in lower corners, no torso, face, legs, props or background. Actual transparent background, no labels, no borders.",
+      "generated_file": "exec-6dda7bb5-82e1-4a85-83ba-f42b7ff257c8.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/hound_grip_boundary.png",
+      "mode": "generate",
+      "references": [
+        "assets/hound.png",
+        "assets/hands_boundary.png"
+      ],
+      "prompt": "Use case: stylized-concept. Create a polished first-person horror-game RESTRAINT animation atlas, EXACTLY THREE columns TWO rows, equal wide landscape cells. Reference1 is the SAME gray gaunt long-eared dog identity; Reference2 is the pale hands and loose gray-white cuffs of Boundary. All six frames show a coherent physical interaction, rather than detached hands floating over a dog. The gray dog is at lower center and grips ONLY the CLOTH of the left forearm sleeve with its jaws, no skin injury or blood. The right hand presses the dog collar/side of neck; both forearms enter from bottom corners and contact the animal. Frame1 dog lunges upward, mouth open and hands react toward it; frame2 jaws close on the left sleeve fabric, right hand firmly grasps collar; frame3 dog pulls fabric sideways left while player braces and pushes its neck; frame4 player pushes firmly outward with right palm on collar and left wrist twisting free, dog head tilts right; frame5 jaws release cloth as arms shove dog away; frame6 dog recoils downward, hands recover toward lower corners. Consistent dog scale, clothing and anatomy, all paws and hands inside each cell. Interlock jaws, cloth and hands convincingly. Detailed crisp Doom-era pixel art with natural fabric tension and animal motion. No actual floor, scenery, face, torso, gun, text or border, fully transparent background; upper half of every cell mostly empty for gameplay.",
+      "generated_file": "exec-b8cf2676-77c3-4ab9-9749-148d2dccef7e.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/hound_grip_sayaka.png",
+      "mode": "edit",
+      "references": [
+        "assets/hound_grip_boundary.png",
+        "assets/hands_sayaka.png"
+      ],
+      "prompt": "Image1 is the edit target: THREE-column TWO-row six-frame first-person dog restraint animation. Image2 is only the clothing identity reference for Miki Sayaka. Change ONLY the player arms: both hands white gloves, blue-white cuffs with oval gold details and matching blue-white sleeves. Change the cloth in the dog mouth to the same sleeve fabric. Preserve the exact dog identity, all six poses, physical hand-to-collar and jaw-to-sleeve contact, positions, proportions, frame order, pixel style and transparency. No new objects, face or scenery. Actual transparent background.",
+      "generated_file": "exec-2118648f-94b9-48e7-ab44-2fcf7d283e9c.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/hound_grip_teio.png",
+      "mode": "edit",
+      "references": [
+        "assets/hound_grip_boundary.png",
+        "assets/hands_teio.png"
+      ],
+      "prompt": "Image1 is the edit target: THREE-column TWO-row six-frame first-person dog restraint animation. Image2 is only the Tokai Teio clothing reference. Change ONLY the player arms: anatomical LEFT hand purple glove, RIGHT hand white glove, blue and gold diamond-laced cuffs and matching blue-white sleeves. Change the cloth held by the dog to matching sleeve fabric. Preserve the same dog, all six poses, convincing collar/neck and cloth contact, positions, anatomy, frame order and transparency. No extra objects, face, background or text. Crisp detailed pixel art, actual transparent background.",
+      "generated_file": "exec-ea2585eb-fed2-451d-a9d8-bddeb9708531.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/hound_grip_hai.png",
+      "mode": "edit",
+      "references": [
+        "assets/hound_grip_boundary.png",
+        "assets/hai_actions.png"
+      ],
+      "prompt": "Image1 is the edit target: THREE-column TWO-row six-frame first-person dog restraint animation. Image2 is only the hand and sleeve identity reference for Hai. Change ONLY the player arms to opaque black leather gloves and loose black cloak sleeves with charcoal highlights, NO visible skin. Change sleeve cloth in the dog mouth to black fabric. Preserve the identical gray dog, all six poses, interlocking jaws and cloth and hands pressing the collar/neck, anatomy, positions, scale, frame order and transparency. No face, objects, background or text, actual transparent background and crisp detailed pixel art.",
+      "generated_file": "exec-1e365d9e-7d87-47cc-b399-078701d19abe.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/vault_hai.png",
+      "mode": "edit",
+      "references": [
+        "assets/vault_boundary.png"
+      ],
+      "prompt": "Change ONLY the hands and sleeves in this transparent THREE-column TWO-row six-frame first-person vault atlas. They belong to Hai: opaque BLACK leather gloves with subtle charcoal gray highlights, loose BLACK hooded-cloak sleeves. No visible skin. Preserve every hand pose, sprite position, scale, anatomy, frame order, layout, empty center, pixel style and actual alpha transparency. No added objects, background, labels or other changes.",
+      "generated_file": "exec-6c883bbb-566c-4d49-a060-0c3b1e3da8a9.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/kick_hai.png",
+      "mode": "edit",
+      "references": [
+        "assets/kick_teio_v07.png"
+      ],
+      "prompt": "Change ONLY the clothing of this transparent THREE-cell first-person OUTGOING kick animation to Hai gothic all-black clothing: black trousers, substantial black leather lace-up boots with charcoal highlights, loose black cloak hem at the bottom edge. No skin or colored accessories. Preserve the exact three-cell strip, pose order, scale and correct forward kick perspective: in ALL cells the TOE points AWAY from the viewer and the UPPER of the boot is visible. Never show an entire sole facing the camera. No face, objects, background, labels or text. Crisp detailed retro pixel art and actual transparent background.",
+      "generated_file": "exec-b2ea0166-ef56-48b3-a105-837348c1ca46.png",
+      "transparent_background": true
+    }
+  ]
+}

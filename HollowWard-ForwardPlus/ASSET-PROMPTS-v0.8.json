@@ -1,0 +1,60 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/hound.png",
+      "prompt": "Use case: stylized-concept. Transparent retro horror game sprite atlas, EXACTLY two columns by two rows of four equal square cells. The SAME original gaunt hospital hunting dog in every cell: ash-gray short fur, narrow ribbed body, long pointed ears, dark collar, dull ivory teeth, pale tired eyes, no glowing effects, no blood or injury. An unsettling animal that restrains rather than damages the player. Cell1 full-body three-quarter walking left; cell2 same dog stepping forward toward camera with head low and mouth open; cell3 front close view of head and forepaws looking upward at camera, gripping an invisible sleeve below frame, no actual sleeve drawn; cell4 full-body rear three-quarter running away right. Keep all ears, paws and tails inside their cell, generous transparent margins. Crisp detailed Doom-era pixel sprites with cool charcoal and muted gray shading. No room, no floor, no cast shadows outside sprites, no labels, no borders, no checkerboard. Actual zero-alpha transparent background.",
+      "generated_file": "exec-b2ef076f-c834-4c48-8daf-dab4b978b7c1.png",
+      "transparent_background": true,
+      "status": "selected"
+    },
+    {
+      "file": "assets/push_boundary.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. Transparent first-person retro horror game animation atlas. EXACTLY 3 columns and 2 rows, equal wide landscape cells. Six coherent PUSH AWAY poses using ONLY two pale bare hands and forearms in oversized gray-white button-up shirt cuffs, no jewelry. Frame1 reach down toward bottom middle; frame2 curl fingers as if holding an invisible collar; frame3 braced bent wrists push forward; frame4 both arms extend forward firmly; frame5 palms open release and recoil; frame6 hands return to lower corners. Do not draw the invisible animal or collar. Consistent natural five-finger hand anatomy and matching cuffs in all six frames. Hands and forearms occupy lower half of each cell, large empty area above and between them. Deliberate crisp detailed pixel art with cool gray and skin-tone palette. Clean dark-gray sprite silhouette edges. All areas outside the hands and sleeves have exactly zero alpha. No background, no scenery, no shadows outside sprites, no special effects, no outlines around the silhouettes, no text or grid borders.",
+      "generated_file": "exec-c3a89ee8-f61f-4c76-8990-99371e23bbaf.png",
+      "transparent_background": true,
+      "status": "selected"
+    },
+    {
+      "file": "assets/push_sayaka.png",
+      "references": [
+        "assets/push_boundary.png",
+        "assets/hands_sayaka.png"
+      ],
+      "prompt": "Image1 is the edit target: transparent THREE-column TWO-row six-pose first-person PUSH-AWAY atlas. Image2 is only a hand and clothing reference for Miki Sayaka. Change ONLY hands and cuffs in Image1 to white gloves and blue-white cuffs with oval gold details from Image2. Preserve every pose, hand anatomy, sprite position and scale, frame order, atlas layout and alpha transparency. Only arms and hands, no dog, no objects or scenery. Crisp detailed pixel art. Actual transparent background, no text.",
+      "generated_file": "exec-983efe30-8c21-4f59-983c-de3c1d3d908f.png",
+      "transparent_background": true,
+      "status": "selected"
+    },
+    {
+      "file": "assets/push_teio.png",
+      "references": [
+        "assets/push_boundary.png",
+        "assets/hands_teio.png"
+      ],
+      "prompt": "Image1 is the edit target: transparent THREE-column TWO-row six-pose first-person PUSH-AWAY atlas. Image2 is only the hand and clothing reference for Tokai Teio. Change ONLY hands and cuffs in Image1: anatomical LEFT hand violet glove, RIGHT hand white glove, matching blue-gold diamond-pattern cuffs and white sleeves from Image2. Preserve all six poses, anatomy, frame order, sprite placement and scale, atlas layout and alpha transparency. No dog or other objects, no face, no scenery or text. Detailed crisp pixel art, actual zero-alpha background.",
+      "generated_file": "exec-aa69da0f-5eb8-42ad-b5b0-4798937c961c.png",
+      "transparent_background": true,
+      "status": "selected"
+    }
+  ],
+  "cleanup": {
+    "file": "assets/push_boundary.png",
+    "references": [
+      "assets/push_boundary_draft.png"
+    ],
+    "prompt": "Clean up ONLY the edge matting of this transparent six-frame pixel hand atlas. Remove every stray bright magenta, saturated blue and white fringe pixel OUTSIDE the hands and sleeves, and remove detached noisy pixels around the silhouettes. Replace those fringe and detached pixels with true zero-alpha transparency. Keep the original six hand poses, anatomy, skin colors, gray-white sleeves, exact positions, sizes and three-column two-row layout unchanged. Preserve legitimate white shirt highlights and opaque hand pixels inside the silhouettes. No new outline, no glow, no added content, no background. Crisp clean natural edges on an actual transparent background.",
+    "status": "discarded",
+    "generated_file": "exec-b21634d5-693f-4917-912b-a8a152ab5d14.png"
+  },
+  "boundary_draft": {
+    "file": "assets/push_boundary.png",
+    "references": [
+      "assets/hands_boundary.png"
+    ],
+    "prompt": "Use case: stylized-concept. Image1 is an identity reference only: Boundary pale bare hands and loose oversized gray-white shirt cuffs. Create a transparent SIX-frame first-person PUSH-AWAY / STRUGGLE animation atlas, EXACTLY THREE columns TWO rows, six equal wide landscape cells. Camera looking slightly downward at an invisible dog holding the camera character: do NOT draw the dog. Only two hands and forearms. Frame1 hands reach down toward lower middle; frame2 fingers curl as if grasping the invisible dog collar with hands separated; frame3 braced wrists push forward at lower centre; frame4 both arms extend away from camera firmly; frame5 palms open releasing the invisible dog and recoil gently; frame6 hands settle back into lower corners. Natural hands with five fingers, coherent motion and consistent anatomy and clothing. All sprites primarily in bottom half of each cell, centre and upper half mostly transparent. No torso, face, legs, props or scenery, no labels or cell borders. Detailed crisp 1990s horror pixel art with cool gray colors. Actual zero-alpha transparent background.",
+    "status": "discarded",
+    "generated_file": "exec-78de4d3c-e18b-4dfc-b556-1857ef23d827.png"
+  }
+}

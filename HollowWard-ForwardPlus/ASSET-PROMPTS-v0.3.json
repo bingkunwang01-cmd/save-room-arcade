@@ -1,0 +1,56 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/weapon_boundary.png",
+      "mode": "edit",
+      "prompt": "Use case: precise-object-edit. Image 1 is the edit target, an existing transparent nine-frame retro game animation atlas. Image 2 is a sleeve and hand appearance reference. Change ONLY the hand and sleeve appearance in all nine frames: replace the white gloves and blue/gold cuffs with the pale bare hands and loose oversized gray-white shirt cuffs from Image 2. Preserve the exact object, poses, frame layout, transparency, canvas size, scale, and all nine compositions from Image 1. Remove blue/gold fabric details entirely. Keep the same crisp pixel art. No new objects, no text, no changes to the animation timing or pose sequence.",
+      "references": [
+        "assets/weapon_sayaka.png",
+        "assets/hands_boundary.png"
+      ]
+    },
+    {
+      "file": "assets/weapon_sayaka.png",
+      "mode": "generate",
+      "prompt": "Create one transparent game animation sprite atlas, exactly 3 columns and 3 rows equal cells. First-person forearms only, matching the supplied sleeve/glove reference. White gloves with blue-white cuffs and small gold trim. A single fictional vintage dark-metal pistol game prop with a wooden grip, consistent size and shape in all nine cells. Nine poses in reading order: 1 held ready at bottom center-right; 2 short recoil pose; 3 recovering from recoil; 4 tilted sideways for a reload animation; 5 other hand bringing a small brass cartridge toward the prop; 6 returning to ready; 7 lowering the prop toward the right hip; 8 prop almost fully out of view on the right; 9 raising it back into view. This is a stylized animation sheet, not an instructional diagram. No firing flash, no targets, no impacts, no injured people, no blood, no face or torso. Detailed crisp retro pixel art, readable silhouettes, muted colors, transparent upper half of every cell. Wide landscape canvas with nine equal landscape cells. No text, no cell borders, no labels, no checkerboard, actual transparent alpha background.",
+      "references": [
+        "assets/hands_sayaka.png"
+      ]
+    },
+    {
+      "file": "assets/kick_boundary.png",
+      "mode": "generate",
+      "prompt": "Create a transparent first-person boot movement sprite strip, exactly THREE equal square cells side by side in a wide 3:1 image. Black chunky lace-up boot and black stocking, matching the supplied clothing reference. One boot and lower leg only in each cell. Left cell boot bent back low in the frame; middle cell lower leg extended forward with strong foreshortening, sole toward the camera center; right cell boot returning down out of view. Consistent footwear and scale across all three poses. No contact with an object or person, no impacts or injury, no head or torso, no weapon. Detailed crisp retro pixel art. Generous transparent space around each isolated pose. No text, no labels, no borders, no checkerboard, actual transparency.",
+      "references": [
+        "assets/boundary.png"
+      ]
+    },
+    {
+      "file": "assets/kick_sayaka.png",
+      "mode": "generate",
+      "prompt": "Create a transparent first-person boot movement sprite strip, exactly THREE equal square cells side by side in a wide 3:1 image. Blue-and-white costume boot with gold trim, matching the supplied clothing reference. One boot and lower leg only in each cell. Left cell boot bent back low in the frame; middle cell lower leg extended forward with strong foreshortening, sole toward the camera center; right cell boot returning down out of view. Consistent footwear and scale across all three poses. No contact with an object or person, no impacts or injury, no head or torso, no weapon. Detailed crisp retro pixel art. Generous transparent space around each isolated pose. No text, no labels, no borders, no checkerboard, actual transparency.",
+      "references": [
+        "assets/sayaka.png"
+      ]
+    },
+    {
+      "file": "assets/textures_surgery.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. Asset type: square 2 by 2 perfectly aligned Doom-style texture atlas, four equal square materials, no labels, no margins. Abandoned SURGICAL hospital floor, distinct cold white/cyan/blue palette. Top-left: front-on dirty white ceramic wall tiles with cyan lower wall, surgical-room stains and cracked grout. Top-right: top-down white and dark navy checkerboard floor tiles, subtle water stains. Bottom-left: flat metallic acoustic ceiling panels with cold gray vents, no perspective. Bottom-right: flat old blue-green surgical double door metal with small frosted window, no words. Crisp detailed retro pixel art, richly textured but clean material structure, no people, no symbols, no text, no lighting perspective. Quadrants occupy exactly the four quarters.",
+      "references": []
+    },
+    {
+      "file": "assets/textures_isolation.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. Asset type: square 2 by 2 perfectly aligned Doom-style texture atlas, four equal square materials, no labels, no margins. Abandoned QUARANTINE hospital floor with dark ochre, rust-brown, dirty amber and black palette, clearly different from surgical white/cyan. Top-left: front-on peeling mustard plaster wall with rusty lower metal cladding and a narrow black/ochre hazard stripe. Top-right: top-down grimy dark iron floor grates and rusty seams. Bottom-left: low industrial ceiling metal panels with corroded pipes, flat texture. Bottom-right: flat rust-brown heavy isolation door with black barred window, no lettering. crisp detailed retro pixel art, no people, no perspective, no text, no gradients. Quadrants exactly fill the four quarters.",
+      "references": []
+    },
+    {
+      "file": "assets/interaction_textures.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. Asset type: square 2 by 2 retro horror game texture atlas with four exactly equal square quadrants, no gaps or labels. Top-left: flat weathered wood plank surface, brown wood grain, nail holes, cracked splinters, no perspective. Top-right: front-on grimy gray-green hospital locker double-door texture with hinges, slits and handles, no words. Bottom-left: flat dark gray industrial ventilation duct ribbed metal texture with screws and grime, no perspective. Bottom-right: a SINGLE small brass pistol cartridge standing vertically, isolated centered on near-black square, readable pixel pickup icon, no labels. Consistent detailed crisp Doom-era pixel art, muted color palette, no humans, no extra objects, no borders.",
+      "references": []
+    }
+  ]
+}

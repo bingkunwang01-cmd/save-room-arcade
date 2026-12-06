@@ -1,0 +1,63 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "character_reference": "https://umamusume.jp/character/tokaiteio/",
+  "assets": [
+    {
+      "file": "assets/teio.png",
+      "generated_file": "exec-c05d76a3-85b7-46d9-8f3c-c74816b00fcb.png",
+      "references": [
+        "official Tokai Teio racing-outfit image, identity and clothing reference only"
+      ],
+      "prompt": "Use case: style-transfer. The input image is a character identity and outfit reference only, Tokai Teio from Uma Musume. Create ONE polished full-body standing character-selection sprite on a genuinely transparent background. Preserve her brown ponytail with white forelock, horse ears, blue eyes, blue-white racing uniform with gold trim and pink necktie, asymmetric white and purple gloves with large royal-blue gold-laced cuffs, white tall boots, brown tail. Neutral alert pose, arms relaxed, empty hands, complete head and boots in frame. Detailed crisp 1990s game pixel art with deliberate pixel clusters, cool muted shading, consistent natural proportions, no chibi, fully clothed nonsexual game character presentation. No words, weapons, background, shadow outside figure, watermark or additional characters.",
+      "mode": "generate"
+    },
+    {
+      "file": "assets/hands_teio.png",
+      "generated_file": "exec-d4dbbafb-c3e9-49d7-b9be-27f317146425.png",
+      "references": [
+        "official Tokai Teio racing-outfit image, clothing reference only"
+      ],
+      "prompt": "Use case: stylized-concept. Character clothing reference only: Tokai Teio's blue-white racing uniform. Generate a landscape 16:9 transparent first-person game overlay showing ONLY her empty hands and forearms entering from bottom-left and bottom-right. Anatomical right hand at screen right wears a WHITE glove; anatomical left hand at screen left wears a dark violet glove. Both wrists have large royal-blue cuffs with fine gold diamond lacing and white trim matching the reference. Hands in a cautious loosely curled walking pose, occupying only bottom third. Upper two-thirds and central region genuinely transparent. Detailed retro pixel art, crisp clusters, not smooth illustration. No weapon, no face, no torso, no text, no background or checkerboard.",
+      "mode": "generate"
+    },
+    {
+      "file": "assets/weapon_teio.png",
+      "references": [
+        "assets/weapon_sayaka.png",
+        "official Tokai Teio outfit reference"
+      ],
+      "prompt": "Use case: precise-object-edit. Image1 is the edit target, an existing transparent 3 by 3 game animation atlas. Image2 is a clothing appearance reference only for Tokai Teio. Change ONLY glove and cuff appearance in every cell: the right hand holding the prop wears a white glove, the other hand during the reload wears a dark violet glove. Replace all blue-white gold oval cuffs with Tokai Teio's large royal-blue cuffs with gold diamond lacing and white trim. Preserve the exact fictional vintage pistol prop, pose sequence, transparent background, frame layout, size, silhouette positions and every composition in image1. Detailed crisp retro pixel art. No new objects, no firing flash, no targets, no impacts, no blood or text.",
+      "generated_file": "exec-f45cc60a-f643-492f-999b-dea1ad3203d5.png",
+      "mode": "edit"
+    },
+    {
+      "file": "assets/kick_teio.png",
+      "references": [
+        "official Tokai Teio outfit reference"
+      ],
+      "prompt": "Use case: stylized-concept. Input image is clothing reference only. One genuinely transparent horizontal sprite animation strip with EXACTLY THREE equal square cells, no borders. First-person view of Tokai Teio's one lower leg and boot performing a game obstacle kick, no visible upper body. Her white knee-high riding boot with subtle blue trim and dark violet ribbon matches reference. Cell1 leg lifting at bottom, cell2 boot extended toward center in a kick with sole facing forward, cell3 leg retracting toward bottom. Same boot, consistent scale, crisp detailed pixel art for a retro first-person game. Mostly transparent cells, upper region clear. No opponent, no face, no target, no contact effect, no text or labels.",
+      "generated_file": "exec-e01f0047-e1b7-4d70-a6ea-34f2a9566112.png",
+      "mode": "generate",
+      "initial_generated_file": "exec-d797baf8-9fb0-4a8d-aab6-9e3183e15e21.png",
+      "final_edit_prompt": "Use case: background-extraction. The input image is the edit target: an existing THREE-cell pixel-art kick-animation strip. Remove ONLY the pale white/gray background everywhere between and around the boots, making that entire background genuinely transparent with alpha exactly zero. Preserve every boot and leg, their white boot material, gold accents, purple ribbons, sprite positions, scale, all three poses, canvas dimensions and equal-cell layout. The boots and legs themselves must be fully opaque. Distinguish white boots from the white background by their dark pixel outlines. Do not add a checkerboard or a solid background. No other edits. Final image is a real transparent PNG game sprite atlas."
+    },
+    {
+      "file": "assets/monster_forms.png",
+      "prompt": "Use case: stylized-concept. Asset type: transparent retro horror monster sprite atlas, EXACTLY THREE columns and FOUR rows, twelve equal rectangular cells, no gutters drawn and no labels. Each column is ONE different original floating mouth-creature, preserved consistently through its four rows. Column1: crimson split-shell orb, two pointed fleshy fins, huge uneven ivory teeth, small black eyes. Column2: pallid bandage-wrapped spherical creature with one central dark eye and vertical tooth-lined mouth, trailing tiny torn bandage ends. Column3: charcoal cracked porcelain mask orb with four dim amber eyes and a very wide ragged grin, asymmetrical jagged crest. NO limbs, no recognizable branded characters. All creatures fit within their own cells with generous transparent padding and same general body size. Rows: row1 facing front mouth open, row2 front mouth half closed, row3 left side three-quarter, row4 rear view. Detailed Doom-era pixel sprite art, crisp pixel clusters, limited desaturated palette, unsettling stained surfaces, a few dark dried red smears but no bodies, no injuries or dismemberment. All cells genuinely transparent outside the creature. No scenery, no text, no checkerboard, no ground shadow.",
+      "generated_file": "exec-fe27fe8a-9ba1-47e5-bfea-5752f16a5f83.png",
+      "mode": "generate"
+    },
+    {
+      "file": "assets/clown.png",
+      "prompt": "Use case: stylized-concept. Asset type: genuinely transparent 2 by 2 retro horror enemy sprite atlas, four equal square cells, no text or borders. SAME original sinister abandoned-hospital clown in all four cells: tall thin figure, dirty ivory and faded burgundy striped baggy suit, oversized ragged ruff, cracked white face makeup, tiny red nose, black hollow eyes, unnaturally broad crooked grin, dark gloves, large dark shoes. No weapons, no copyrighted clown resemblance. Cell top-left full-body front walking left foot forward; top-right front walking right foot forward; bottom-left crouching low on all fours to crawl in a ventilation duct with clearly visible front face; bottom-right back full-body walking. Complete figure inside each cell, transparent padding, consistent costume and proportions. Fine detailed 1990s horror pixel art, crisp readable clusters, restrained unsettling grime, no gore or injured people, no scenery, no floor shadow, actual transparent alpha, no checkerboard.",
+      "generated_file": "exec-7909aa9a-df15-46ac-a71a-f54e7bb7a71d.png",
+      "mode": "generate"
+    },
+    {
+      "file": "assets/entrance_doors.png",
+      "prompt": "Use case: stylized-concept. Game texture asset, wide landscape 2:1 texture atlas of exactly TWO equal square tiles side by side, no gap. The left tile is a LEFT hospital entrance door leaf. The right tile is its matching RIGHT door leaf. Together they form one symmetrical closed double door with a central seam. Flat front-on orthographic texture, no perspective. Dirty desaturated green painted metal, aged ivory trim, a narrow rectangular wired-glass observation window in the upper third of each leaf. The left leaf has its vertical metal pull handle close to its RIGHT inner edge. The right leaf has its matching vertical handle close to its LEFT inner edge. Hinges at the outermost edges. Consistent bottom kick plates, aligned window heights and trim heights across the central seam. Rich detailed crisp retro game pixel art, subtle rust and peeling paint, dark hospital atmosphere, flat even material lighting. No letters, no logos, no extraneous frame around atlas, no blood, no people. Both leaves face the viewer and fill their respective square tiles exactly.",
+      "generated_file": "exec-7dc49d69-ec56-4dd5-9a36-fec44d90dc10.png",
+      "mode": "generate"
+    }
+  ]
+}

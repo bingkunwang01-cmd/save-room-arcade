@@ -1,0 +1,33 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/sorcerer.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. One full body transparent character selection sprite for a detailed Doom era pixel horror game. Original character called Sorcerer, age 19 adult, short stature, androgynous feminine build, modest practical clothing. Gray-white layered wizard robe and hood, face completely concealed by an opaque pale carved mask except for TWO narrow eye openings showing amber irises. No visible mouth, nose, cheeks or skin of face. A belt with small scroll case, robe hem above practical gray cloth leg wraps and black ankle boots, gray-white soft oversized sleeves, pale bare hands at sides. Neutral front facing stance, hands empty. No staff, no gun, no text, no background or shadows outside silhouette. Crisp deliberate pixel clusters, richly shaded dirty ivory/gray linen and charcoal, eerie hospital game palette, natural adult proportions not chibi. Entire figure including boots contained with generous transparent margin. Actual alpha background.",
+      "generated_file": "exec-001c97d6-2e91-4d1a-9a69-77b1c0941172.png"
+    },
+    {
+      "file": "assets/weapon_sorcerer.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Transparent FIRST PERSON gun animation atlas EXACTLY 3 columns by 3 rows, nine equal landscape cells. Only pale bare hands in wide gray-white WIZARD ROBE sleeves with simple loose ivory cuffs (no shirt buttons), holding SAME rusty single-shot break-action pistol. Polished detailed Doom-like pixel game sprite art, crisp pixel clusters and muted horror lighting, anatomically correct consistent hand count. Row-major cells: 1 pistol ready aimed forward, 2 trigger fired small orange muzzle flash, 3 recoil muzzle raised, 4 open breech supporting hand reaches chamber, 5 fingers insert ONE brass cartridge, 6 hands close breech, 7 lowering pistol toward lower right to stow behind body, 8 both empty hands relaxed at lower corners pistol completely absent, 9 drawing pistol back into view from lower right. Keep gun and costume consistent; both forearms enter from bottom edge of each cell. Generous transparent gutters and central view gap, no labels, no frame borders, no torso/head, no text. Real transparent alpha.",
+      "generated_file": "exec-fda57524-3688-4c62-85f7-1dcfd87f387d.png"
+    },
+    {
+      "file": "assets/blink_sorcerer.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. FIRST PERSON transparent hand overlay atlas EXACTLY 2 columns by 2 rows, four equal wide landscape cells. Original adult sorcerer pale bare hands with wide loose gray-white linen wizard robe sleeves (no buttons). Detailed Doom era pixel horror sprite art, restrained amber magical glimmer, crisp pixel clusters. Frame1 both hands relaxed entering lower left and right, palms partly curled; frame2 left hand rising with two fingers lightly extended and right hand preparing a spell, frame3 both hands reaching forward slightly with fingers extended and a few tiny amber motes along fingertips, frame4 hands settling back into relaxed pose. Hands never cover center sightline. Only two hands and forearms in each cell, no weapon, no object, no body, no face, no lettering, no dividing borders. Match anatomy and robe across all four cells, actual transparent background.",
+      "generated_file": "exec-03631b2a-e792-488a-a3f9-27436b5646e9.png"
+    },
+    {
+      "file": "assets/worm_atlas.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Original horror-game monster sprite PARTS atlas, square transparent image EXACTLY two columns two rows equal square cells. Consistent gigantic crawling earthworm monster with dark burgundy fleshy armored rings, gray swollen scar tissue and small black bristles. Upper left: worm HEAD front three-quarter view, round circular maw with concentric uneven teeth and no eyes. Upper right: same worm head side profile facing right, maw open. Lower left: ONE bulbous articulated BODY SEGMENT viewed front three-quarter, ring ridges and small hooked crawling feet underneath, fully isolated oval silhouette. Lower right: ONE tapered TAIL SEGMENT with matching ring ridges and bristles. Each part centered within own cell, large transparent gutters, no full worm spanning cells. Rich deliberate Doom pixel sprite art, dark unsettling bloody design, no human remains, no words, no labels, no background, actual alpha. Parts will be assembled into a long articulated creature by game engine.",
+      "generated_file": "exec-52e6f9fa-af26-433a-bb61-cd5613effa55.png"
+    }
+  ]
+}

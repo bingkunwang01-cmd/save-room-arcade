@@ -1,0 +1,33 @@
+Hollow Ward 0.14 — additional audio credits
+
+Dark Carnival (extended)
+Author: Machine
+Source: https://opengameart.org/content/dark-carnival
+Original: https://opengameart.org/sites/default/files/dark_carnival_extended_.mp3
+License: Creative Commons Attribution 3.0 Unported
+https://creativecommons.org/licenses/by/3.0/
+Game asset: bgm_arcade_carnival.ogg
+Changes: MP3 converted to stereo OGG Vorbis; looped in the game. On floors 2/3,
+playback pitch is 0.96 / 0.90. Author attribution is also in the game's Settings.
+
+Double ping
+Author: Slap Alert / Apex North Enterprise
+Source: https://slapalert.com/sounds/double-ping
+Original: https://slapalert.com/assets/sounds/double-ping.8c10ddba.wav
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Game asset: slot_spin_v014.wav
+Changes: repeated four times, padded/faded to 2.6 seconds, converted to mono 22050 Hz.
+
+slot machine payout.wav
+Author: jack126guy (Freesound)
+Source: https://freesound.org/people/jack126guy/sounds/361346/
+Download edition: https://slapalert.com/sounds/slot-payout
+Original download: https://slapalert.com/assets/sounds/slot-payout.b8620bde.mp3
+License: CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+Game asset: slot_payout_v014.wav
+Changes: Slap Alert's MP3 edition converted to mono 22050 Hz WAV.
+
+The four sword sounds (sword_draw / sword_throw / sword_parry / sword_wall)
+are original local synthesis for this project. Reproduction: tools/make_audio_v014.py.
