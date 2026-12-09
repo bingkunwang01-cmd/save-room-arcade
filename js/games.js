@@ -160,5 +160,78 @@ window.SAVE_ROOM = {
         },
       ],
     },
+    {
+      id: 'aphasia',
+      no: '002',
+      title: { zh: '失语症', en: 'APHASIA' },
+      tagline: { zh: '声音消失以后，循着残痕前进。', en: 'When the voice goes silent, follow what it left behind.' },
+      genres: ['horror', 'mystery'],
+      theme: { accent: '#b83230', glow: '#d47a54', ink: '#e8e3d7' },
+      version: '1.1.1',
+      updated: '2026-12-09',
+      platform: { zh: '安卓 7.0 及以上', en: 'Android 7.0 and up' },
+      size: '102.5 MiB',
+      engine: 'Godot 4',
+      languages: { zh: '繁体中文、英文', en: 'Traditional Chinese, English' },
+      online: { zh: '离线', en: 'Offline' },
+      icon: 'assets/games/aphasia/icon.webp',
+      cover: 'assets/games/aphasia/cover.webp',
+      highlights: [
+        { value: '6', zh: '个主线章节', en: 'story chapters' },
+        { value: 'PS1', zh: '复古视觉', en: 'retro visuals' },
+        { value: '2', zh: '种游戏语言', en: 'in-game languages' },
+      ],
+      summary: {
+        zh: '第一人称超现实恐怖。穿过废弃病房、硫磺色广场和血肉之塔，在六个章节中解谜、躲避袭击，寻找继续前进的路。',
+        en: 'First-person surreal horror. Explore abandoned wards, a sulfur-lit plaza and a tower of flesh. Solve puzzles and evade pursuers across six chapters.',
+      },
+      about: [
+        {
+          zh: '在病房醒来后，墙上的字迹、遗留的物件和破损的机关都可能是线索。序章有一本残破手记，里面的谜语指向前五章。',
+          en: 'After you wake in the ward, scrawled messages, discarded objects and broken mechanisms may all hold clues. A battered notebook in the prologue offers riddles for the first five chapters.',
+        },
+        {
+          zh: '有些路藏在主线之外。留意沿途的门和洞口，它们可能通向隐藏区域或另一段结局。',
+          en: 'Some routes lie off the main path. Keep an eye out for doors and caves that may lead to hidden areas or another ending.',
+        },
+      ],
+      modes: [
+        {
+          name: { zh: '血肉之塔', en: 'The Flesh Tower' },
+          image: 'assets/games/aphasia/cover.webp',
+          text: {
+            zh: '脚下的平台接连塌陷，血肉从下方涌来。沿塔向上跳跃，在途中找齐钥匙碎片。',
+            en: 'Platforms give way beneath you as flesh rises from below. Keep climbing and gather the key fragments along the way.',
+          },
+        },
+      ],
+      shots: [
+        { src: 'assets/games/aphasia/shot-tower.webp', thumb: 'assets/games/aphasia/shot-tower-thumb.webp', zh: '血肉之塔 · 手机触控', en: 'The Flesh Tower with touch controls' },
+        { src: 'assets/games/aphasia/shot-ward.webp', thumb: 'assets/games/aphasia/shot-ward-thumb.webp', zh: '废弃病房', en: 'Abandoned ward' },
+        { src: 'assets/games/aphasia/shot-plaza.webp', thumb: 'assets/games/aphasia/shot-plaza-thumb.webp', zh: '硫磺色广场', en: 'Sulfur-lit plaza' },
+      ],
+      downloads: [
+        {
+          kind: 'apk',
+          label: { zh: '下载安卓版', en: 'Download for Android' },
+          url: 'https://github.com/bingkunwang01-cmd/save-room-arcade/releases/download/aphasia-v1.1.1/Aphasia-1.1.1-android.apk',
+          size: '102.5 MiB',
+          sha256: '9812bc81ce502e91a865971c0637314f2c085f36489c18cf880cc12e90562ed7',
+        },
+      ],
+      install: [
+        { zh: '在安卓手机上下载并打开 APK。', en: 'Download and open the APK on an Android device.' },
+        { zh: '如果手机提示阻止安装，按系统提示允许当前下载应用安装 APK。', en: 'If Android blocks installation, follow the system prompt to allow APK installs from the app you downloaded it with.' },
+        { zh: '横屏游玩。想切换成繁体中文，可以在序章调查损坏的齿轮。', en: 'Play in landscape. Interact with the broken gear in the prologue to switch to Traditional Chinese.' },
+      ],
+      changelog: [
+        {
+          version: '1.1.1', date: '2026-12-09', image: 'assets/games/aphasia/shot-tower.webp',
+          title: { zh: '移动触控与开场演出', en: 'Touch controls and startup' },
+          zh: '增大触屏移动摇杆，开场动画加入 Sole Verge 工作室标志。',
+          en: 'The movement stick is larger on touchscreens, and the startup animation now features the Sole Verge studio logo.',
+        },
+      ],
+    },
   ],
 };

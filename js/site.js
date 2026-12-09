@@ -886,6 +886,7 @@ void main(){
       }
       document.title = `${pick(g.title)}${lang === 'zh' ? ' ' + g.title.en : ''} | Sole Verge`;
       const apk = apkOf(g);
+      const hasSource = (g.downloads || []).some((d) => d.kind === 'source');
       const s = g.shots || [];
       const others = byDate.filter((x) => x.id !== g.id);
       main.innerHTML = `
@@ -901,7 +902,7 @@ void main(){
             <div class="chips" style="margin-top:18px">${chips(g)}</div>
             <div class="ghero__actions">
               ${apk ? `<a class="btn btn--light" href="${esc(apk.url)}">${I.down}${esc(pick(apk.label))}<span class="btn__meta">${esc(apk.size)}</span></a>` : ''}
-              <a class="btn btn--line" href="#download">${I.code}${esc(t('game.source'))}</a>
+              <a class="btn btn--line" href="#download">${hasSource ? I.code : I.phone}${esc(t(hasSource ? 'game.source' : 'game.download'))}</a>
             </div>
           </div>
           <div class="shell">
