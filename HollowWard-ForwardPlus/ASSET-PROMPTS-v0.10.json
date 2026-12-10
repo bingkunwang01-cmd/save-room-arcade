@@ -1,0 +1,15 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/guard_hai_v010.png",
+      "mode": "generate",
+      "references": [
+        "assets/hai_actions.png"
+      ],
+      "prompt": "Use case: stylized-concept. The reference is ONLY the identity of Hai black leather gloves and loose black cloak sleeves, no visible skin. Make a transparent FIRST-PERSON BOXING HIGH-GUARD animation atlas, EXACTLY TWO columns TWO rows, four equal wide landscape cells. Both hands are CLOSED FISTS, knuckles toward the viewer or slightly forward, palms inward, thumbs naturally outside the curled fingers. Ordinary fitted black leather gloves, not padded boxing gloves. Forearms rise from lower left and right; fists are at cheek height near the left and right sides of the camera, elbows tucked, chin protected, clear gap in the centre to see the corridor. Do NOT cross the forearms into an X, do NOT show open palms. Frame1 fists coming up into the guard; frame2 stable orthodox boxing high guard with left fist slightly forward and right fist near cheek; frame3 same guard with only a very subtle weight shift, hands staying in the same positions; frame4 fists lowering toward lower corners after blocking. Keep anatomy, hand size and costume consistent, deliberate crisp detailed horror-game pixel art in black/charcoal highlights. ONLY hands and forearms, no face, body, opponent, weapon, prop, lettering, background or cell borders. Actual zero-alpha transparent background.",
+      "generated_file": "exec-2f71f59b-46e4-418e-b8f0-57d702d1766d.png",
+      "transparent_background": true
+    }
+  ]
+}

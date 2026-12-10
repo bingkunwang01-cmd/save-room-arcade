@@ -1,0 +1,47 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/ui_minimap_frame.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Detailed retro PS2-era survival horror game pixel art, crisp textured pixels, antique tarnished dark bronze and gunmetal, tiny dried crimson blood stains, restrained desaturated teal glints. No logos, no letters, no watermark. One portrait 7:8 rectangular minimap FRAME ONLY with true transparent background and completely transparent empty center. All decoration confined to outer FIVE PERCENT of width and height so the central NINETY PERCENT is fully transparent. Thin riveted metal bezel, beveled corners with subtle etched maze lines, very small rust flecks and red scratches. Symmetric rectangular aperture, do not fill any interior with black, no glass, no content, no shadows in center. Entire outer frame contained within canvas.",
+      "generated_file": "exec-826d9c5c-d262-4361-b344-ca6fd41f09b3.png"
+    },
+    {
+      "file": "assets/ui_joystick_ring.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Detailed retro PS2-era survival horror game pixel art, crisp textured pixels, antique tarnished dark bronze and gunmetal, tiny dried crimson blood stains, restrained desaturated teal glints. No logos, no letters, no watermark. One perfectly circular mobile joystick OUTER RING with true transparent background and center. Ring spans approximately 90 percent of square canvas, ring thickness 6 percent of canvas; center fully transparent, outside circle transparent. Four subtle engraved cardinal notches, concentric worn metal lips, tiny red stains only on ring, no solid central disk, no arrows floating in middle, no text. Circle fully inside image.",
+      "generated_file": "exec-8f31923b-9bb8-49da-b50d-2fed231ef0e8.png"
+    },
+    {
+      "file": "assets/ui_character_frame.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Detailed retro PS2-era survival horror game pixel art, crisp textured pixels, antique tarnished dark bronze and gunmetal, tiny dried crimson blood stains, restrained desaturated teal glints. No logos, no letters, no watermark. One tall portrait character-card FRAME ONLY approximately 1:2 aspect ratio. True transparent background, entirely transparent inner NINETY PERCENT of width and height. Thin riveted dark metal borders, Gothic angular top corners and subtle bronze ornament at bottom corners, tiny faded blood scratches. Decoration stays within outer FIVE percent borders, no black fill, no portrait, no title space or labels. No shadow across center.",
+      "generated_file": "exec-6e4aaeae-a0f4-4643-8151-1b4fe2c13f14.png"
+    },
+    {
+      "file": "assets/icon_maze_ps2.png",
+      "mode": "generate",
+      "transparent_background": false,
+      "prompt": "Use case: stylized-concept. One SQUARE premium mobile horror GAME APP ICON inspired by PS2-era dark console game cover art. An isometric maze made from thick weathered stone and tarnished metal hospital corridor walls, centered inside a chunky dark gunmetal rounded square emblem. A small ominous crimson-red entrance glowing deep in maze, cool desaturated teal highlights, dense darkness and worn pixel textures, grainy early-2000s low-poly and pixel-textured game aesthetic. Strong immediately readable maze silhouette even at tiny launcher size, three-dimensional depth, high contrast with restrained blood-red accent. Fill whole square with opaque near-black textured background. No people, no text, no letters, no PS2 or Sony logo, no watermark.",
+      "generated_file": "exec-aefb8553-3ae7-43f5-9605-8d7fc372546b.png"
+    },
+    {
+      "file": "assets/arcade_symbols.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Transparent GAME SLOT SYMBOL atlas, EXACTLY FIVE columns FOUR rows of TWENTY equal SQUARE cells. Each icon isolated and centered in its own cell with generous transparent gutters. Detailed retro horror arcade pixel art with vivid readable colored symbols and dark shading, no panel background or borders. ROW-MAJOR order EXACTLY: row1 strawberry, blueberries, cherries, orange, banana bunch; row2 purple grapes, pear, faceted diamond, golden numerals 777, segmented burgundy worm; row3 swarm of gray moths, eerie eyeball, black spherical wedge-mouth monster with red eyes, purple tentacle, small teddy bear holding knife; row4 orange flame, round black bomb with fuse, blood-red numerals 666, empty hollow gray ring to signify no prize, tiny rusty brass coin. No words or lettering except exactly the specified 777 and 666 symbols. Every image belongs to one cell and never crosses into neighbors. Actual transparent alpha, no checkerboard.",
+      "generated_file": "exec-2c3147fb-c64f-48f6-ac5a-2dd051268270.png"
+    },
+    {
+      "file": "assets/arcade_creatures.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "prompt": "Use case: stylized-concept. Original horror-game ENEMY atlas EXACTLY THREE columns TWO rows of SIX equal SQUARE cells on actual transparent background. One entire isolated enemy in each cell, centered with transparent gutter, matching detailed Doom/PS2 pixel horror style and natural distinct silhouettes. Row1 left: sinister BLACK spherical wedge-mouth creature with glowing RED eyes and jagged ivory teeth, no limbs; middle: creepy small stitched teddy bear holding a rusty knife in one paw, old brown plush fur and button eyes, full body; right: GIANT bomb-throwing monster, hulking humanoid made from rusted spherical iron bombs, a lit fuse on head and bombs in fists, entire body. Row2 left: terrifying original dark demonic pursuer with ragged wing-like silhouette, hooked horns, red eyes, elongated claws, no human nudity; middle: SWARM of 7-10 mottled gray moths with dusty wings circling together, an entire compact cluster; right: one rooted black-purple fleshy tentacle curling upward from a small root cluster on the floor, spines and suckers, full rooted silhouette. No human victims or remains, no environment, no text, no cells or framing lines, no shadows outside silhouettes. Deliberate richly shaded crisp pixel clusters, muted browns/purples/iron with red highlights.",
+      "generated_file": "exec-757481aa-551d-48db-9c70-ba2ccd3c5aed.png"
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/kick_sorcerer.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "references": [
+        "assets/sorcerer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Costume reference only: the sorcerer's BLACK ankle boot, GRAY cloth leg wraps and loose gray-white robe hem. Transparent first-person FORWARD KICK animation atlas EXACTLY 3 columns 1 row, THREE equal SQUARE cells. Only the player's OWN RIGHT boot and shin entering from the bottom right of each cell, camera looking from the wearer's eyes down along the leg. Show the TOP of the boot with laces and rounded toe pointing AWAY toward the scene; NEVER show a sole facing the camera, NEVER reverse the foot. Frame1 knee bends and boot draws back, frame2 right leg extends forward to kick a board with toe/upper boot pointing straight ahead toward upper center, frame3 leg bends back and retreats toward lower right. Gray cloth leg wraps and a little ivory robe fabric near the shin, consistent adult anatomy. Each full action fits own cell with generous transparent gutters. Crisp detailed Doom era pixel sprite art, no board, no floor, no opponent, no text, no borders, no head/body. Real transparent alpha.",
+      "generated_file": "exec-afc73838-d7c3-4bc4-9304-9baa30250ba6.png"
+    },
+    {
+      "file": "assets/vault_sorcerer.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "references": [
+        "assets/blink_sorcerer.png",
+        "assets/sorcerer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Detailed Doom-era horror game pixel art, crisp deliberate pixel clusters, real zero-alpha transparent background. Character reference is the short adult sorcerer: pale BARE hands, wide flowing gray-white linen robe sleeves with soft ivory turned hems, no shirt buttons, no gloves, no face or body. Match the reference costume and hand proportions. FIRST PERSON vault-over-obstacle animation atlas EXACTLY 3 columns 2 rows, SIX equally sized wide landscape cells. Only two hands and forearms in each panel, same gray-white robe cuffs throughout. Row-major: 1 hands lift forward to approach a waist-high ledge, 2 left palm presses downward near bottom-left while right reaches ahead, 3 both palms planted low and fingers hooked over an INVISIBLE horizontal edge supporting body weight, 4 right hand releases and reaches past the edge while left continues bracing, 5 both hands reach forward/down to balance the landing, 6 hands settle into relaxed lower corners. Perspective must be from player's eyes looking forward/down. Empty space in middle and upper half to see game world. No obstacle painted into sheet, no props, no magic, no lettering, no dividing lines, no background. Stable hand anatomy, natural linked motion, hands do not cross panel boundaries.",
+      "generated_file": "exec-c7556bc2-1b30-4ea8-b96f-d0b10df6bb85.png"
+    },
+    {
+      "file": "assets/hound_grip_sorcerer.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "references": [
+        "assets/blink_sorcerer.png",
+        "assets/hound_grip_boundary.png",
+        "assets/sorcerer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Detailed Doom-era horror game pixel art, crisp deliberate pixel clusters, real zero-alpha transparent background. Character reference is the short adult sorcerer: pale BARE hands, wide flowing gray-white linen robe sleeves with soft ivory turned hems, no shirt buttons, no gloves, no face or body. Match the reference costume and hand proportions. The dog reference shows ONLY the existing gray short-haired Doberman-like horror hound design, collar, first person contact and six-cell sequence. Recreate with this sorcerer's plain flowing robe sleeves, NOT button-up shirt cuffs. EXACTLY 3 columns 2 rows SIX equal wide landscape cells, one integrated dog-plus-two-arms scene per cell. Row-major: 1 hound lunges towards player with mouth open, pale hands raise defensively; 2 jaws grip the LEFT robe SLEEVE around forearm, fabric visibly bunched between teeth, right hand on collar/side of neck; 3 hound tugs sleeve right hand begins pushing side of neck, actual contact; 4 hound pulls again while right palm firmly pushes under jaw and left hand clenches; 5 jaws OPEN and release robe cloth as right hand pushes head away; 6 dog recoils downward and away, both empty hands retrieve towards lower corners. The dog never bites skin, no injury to character. Maintain same dog size, costume, hand count, framing and scale. Transparent only around integrated arms and dog; no environment, no text, no cell borders, no external shadows.",
+      "generated_file": "exec-ca7a23d3-26de-4a93-a522-444d16b51c24.png"
+    },
+    {
+      "file": "assets/push_sorcerer.png",
+      "mode": "generate",
+      "transparent_background": true,
+      "references": [
+        "assets/blink_sorcerer.png",
+        "assets/hound_grip_boundary.png",
+        "assets/sorcerer.png"
+      ],
+      "prompt": "Use case: stylized-concept. Detailed Doom-era horror game pixel art, crisp deliberate pixel clusters, real zero-alpha transparent background. Character reference is the short adult sorcerer: pale BARE hands, wide flowing gray-white linen robe sleeves with soft ivory turned hems, no shirt buttons, no gloves, no face or body. Match the reference costume and hand proportions. First-person PUSHING OFF THE SAME GRAY HOUND animation atlas, EXACTLY 3 columns 2 rows SIX equal landscape cells. Dog-plus-two-arms integrated contact view, hound reference for anatomy/design ONLY. All frames: hound jaws grip left forearm's loose gray-white ROBE FABRIC without skin injury, left arm held across lower left, right bare hand pushes dog's collar/neck. Row-major progressive effort: 1 right hand reaches onto collar, 2 palm plants firmly on side of neck, 3 forearm extends and pushes head sideways, 4 player braces harder, right palm against underjaw and dog resists, 5 right arm nearly straight pushing hound farther away while fabric stretches, 6 dog begins opening jaws to loosen grip as player pulls left sleeve back. Every panel must show actual palm-to-dog contact and sleeve in mouth, coordinated anatomy, no floating hands. Keep consistent dog/costume, no shirt buttons, no gloves. Central upper view remains open. No environment, no written text, no cell borders. Transparent background.",
+      "generated_file": "exec-24c645ed-0fe4-4a28-9579-58490052c74c.png"
+    }
+  ]
+}

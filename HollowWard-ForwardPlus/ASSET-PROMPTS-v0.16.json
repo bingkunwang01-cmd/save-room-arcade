@@ -1,0 +1,10 @@
+[
+  {
+    "file": "party_props_materials_v016.png",
+    "transparent": false,
+    "method": "built-in image_gen.imagegen",
+    "prompt": "Use case: stylized-concept. Asset type: production-ready texture atlas for a PS2-era first-person horror hospital game, used on actual low-poly party tables, birthday cake and an antique mechanical music box. Create exactly 2 columns x 2 rows of equal square texture tiles, each tile fills its cell edge to edge, no gutters, no perspective, no objects floating in space, no borders between tiles. Top left: worn deep burgundy and midnight-purple party tablecloth, faded small gold stars, diamonds and subtle jester harlequin motifs, coarse fabric weave and dirt, restrained sparse pattern. Top right: aged vanilla frosting and dark cherry-red jam marbling with old cake crumbs, suitable to wrap around a birthday cake cylinder; no plate or whole cake pictured. Bottom left: dark antique carved walnut music-box wood, engraved delicate curling circus filigree, aged violet-red accents, repeating ornamental surface, no complete music box pictured. Bottom right: scratched antique warm brass mechanism, fine parallel engraved lines and tiny circular rivets, muted highlights, useful for cylinder and comb. Detailed old console hand-painted pixel texture with deliberate visible clusters and slight PS2 grime/dithering, evocative spooky carnival palette, full texture detail, not simplistic, no modern smooth photorealistic render, no text, no letters, no labels, no logos, opaque background.",
+    "output": "exec-ff95f752-f705-4fef-aeb7-361d4b2c6e20.png",
+    "layout": "2x2: party cloth, cake, carved walnut, antique brass"
+  }
+]

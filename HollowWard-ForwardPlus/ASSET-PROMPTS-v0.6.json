@@ -1,0 +1,24 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/clock_prop.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. Transparent retro game prop sprite atlas, EXACTLY 2 columns by 2 rows, four equal square cells, no borders or labels. The SAME small vintage twin-bell alarm clock in all four cells: chipped ivory circular dial with dark simple clock marks and two hands, dull burgundy painted casing, brass twin bells and brass handle, two small feet. Rich detailed crisp 1990s pixel art, worn hospital-horror palette. Top-left: airborne clock tilted 25 degrees. Top-right: clock tilted backward 15 degrees just touching down. Bottom-left: settled upright clock, straight front view. Bottom-right: same settled front view with bells slightly tilted as if ringing, no drawn motion marks. Full object inside every cell with generous transparent padding, same size, same design and dial. No hands, no scenery, no ground shadow, no lettering, no numbers outside dial, no checkerboard. Actual zero-alpha transparent background, clock fully opaque.",
+      "generated_file": "exec-c922135f-9f8c-45b5-9df4-26c56553e270.png"
+    },
+    {
+      "file": "assets/clock_boundary.png",
+      "mode": "generate",
+      "references": [
+        "assets/hands_boundary.png",
+        "assets/clock_prop.png"
+      ],
+      "prompt": "Use case: stylized-concept. Image1 is a hand and sleeve identity reference ONLY: Boundary's pale bare hands and oversized loose gray-white shirt cuffs. Image2 is an object design reference ONLY: the same small ivory-dial burgundy twin-bell brass alarm clock. Create one first-person animation atlas, EXACTLY THREE columns and TWO rows of six equal wide 16:9 cells in reading order. Overall canvas is very wide, 8:3 aspect. No cell borders or labels. Cell1: right hand reaching down toward the right hip to retrieve an object. Cell2: right hand holding the alarm clock up in the bottom-right quarter, face visible. Cell3: right arm drawing the clock back to prepare a throw. Cell4: right arm extending forward and fingers opening to release the clock, clock just beyond fingertips. Cell5: open empty right hand following through with arm extended. Cell6: hand lowering out of view toward bottom-right. Consistent pale bare hands and loose gray-white cuff, natural anatomy, no head or body. Upper half and center of each cell largely transparent for gameplay visibility. Exact same clock design in all poses that show it. Detailed crisp 1990s pixel clusters, same muted cool-gray style as input1. Actual zero-alpha transparent background, opaque hands and clock, no checkerboard, no other objects, no text, no scenery.",
+      "initial_generated_file": "exec-4de9fc08-af9a-4af4-83d4-492a119f56a2.png",
+      "generated_file": "exec-50eb8bd4-5e5b-4ccb-ad5e-cf26367ff0e3.png",
+      "final_edit_prompt": "Edit only two objects in this transparent six-frame game sprite sheet. Keep the image size and THREE-column TWO-row layout exactly. Remove the floating clock from the bottom-left cell and the tiny floating clock from the bottom-middle cell, replacing ONLY those two clocks with zero-alpha transparency. Do not change any hands or sleeves, do not change the top row or any clocks held by hands, do not add a background. Bottom row must contain empty hands only. Preserve all other artwork and transparency exactly.",
+      "integration": "The released clock is drawn by a real rigid-body projectile, avoiding duplicate clocks in the hand animation. Each atlas cell keeps its original aspect ratio at runtime."
+    }
+  ]
+}

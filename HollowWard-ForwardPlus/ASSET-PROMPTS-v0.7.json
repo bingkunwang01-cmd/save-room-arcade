@@ -1,0 +1,54 @@
+{
+  "tool": "built-in image_gen.imagegen",
+  "assets": [
+    {
+      "file": "assets/kick_teio_v07.png",
+      "mode": "edit",
+      "references": [
+        "assets/kick_teio.png"
+      ],
+      "prompt": "Correct the perspective of this transparent three-cell first-person kick animation. Keep the THREE equal square cells in a horizontal strip, the same transparent background, white riding boot, blue trim, gold accents and purple ribbon. It is an OUTGOING kick by the camera character, not an incoming kick toward the camera. The leg starts at the bottom edge, the knee is closer to the camera and the boot is farther away. In ALL THREE cells show the TOP/UPPER of the boot with its toe pointing AWAY from the viewer toward the upper center. Do NOT show the full purple sole facing the viewer. Frame1 right knee lifts with upper of boot visible; frame2 right leg extends forward away from the viewer, toe up and away, upper of boot visible, heel nearer the camera; frame3 leg retracts downward. Natural coherent anatomy, no backward ankle or reversed foot. Preserve detailed crisp retro pixel style and costume. No torso, no scenery, no labels or cell borders. Real zero-alpha transparency around every sprite, opaque legs and boots.",
+      "generated_file": "exec-8a85fcca-d864-469e-90dc-2d4f12c67353.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/vault_boundary.png",
+      "mode": "generate",
+      "references": [
+        "assets/hands_boundary.png"
+      ],
+      "prompt": "Use case: stylized-concept. The input image is a hand and sleeve identity reference only: Boundary's pale bare hands and loose oversized gray-white shirt cuffs. Create a transparent first-person six-frame vault/climb animation atlas, EXACTLY THREE columns and TWO rows, equal wide landscape cells, no borders. Same hands and sleeves, no body or face. Reading order: 1 both hands reaching forward with palms facing down; 2 fingers spread and both palms bracing on an invisible low ledge below the frame; 3 wrists bend as arms press down to lift the camera character; 4 elbows straighten while hands slide toward the lower corners as the camera moves over the ledge; 5 fingers release the ledge and hands lift away; 6 hands return to relaxed positions at bottom left and bottom right. No ledge, box or background drawn: only hands/forearms, they will be composited over real 3D geometry. Keep the center and upper half of every cell largely transparent. Clear consistent hand anatomy and scale, crisp detailed 1990s game pixel art, muted cool gray. Actual zero-alpha transparent background, fully opaque hands, no text, no checkerboard.",
+      "generated_file": "exec-df2e8d92-8625-430a-9db1-af405ebfd8e0.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/vault_sayaka.png",
+      "mode": "edit",
+      "references": [
+        "assets/vault_boundary.png",
+        "assets/hands_sayaka.png"
+      ],
+      "prompt": "Image1 is the edit target, a transparent THREE-column TWO-row six-pose first-person vault animation atlas. Image2 is ONLY a clothing and hand appearance reference. Change ONLY all hands and cuffs in Image1 to the white gloves and blue-white cuffs with oval gold details from Image2, matching Miki Sayaka. Preserve the exact six poses, animation order, anatomy, sprite positions, size, empty central spaces, cell layout and transparent background of Image1. No objects, no boxes, no scenery, no face, no text, no other changes. Crisp detailed pixel art and actual zero-alpha transparency.",
+      "generated_file": "exec-b1c0b2c8-dfaf-4f64-a8e8-37167617eb12.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/vault_teio.png",
+      "mode": "edit",
+      "references": [
+        "assets/vault_boundary.png",
+        "assets/hands_teio.png"
+      ],
+      "prompt": "Image1 is the edit target, a transparent THREE-column TWO-row six-pose first-person vault animation atlas. Image2 is ONLY the hand/cuff appearance reference for Tokai Teio. Change ONLY all hands and cuffs in Image1: anatomical RIGHT hand wears a white glove, anatomical LEFT hand wears a dark violet glove, and both cuffs are royal blue with gold diamond lacing and white trim, exactly as in Image2. Preserve all six poses, sprite positions, anatomy, scale, layout and transparency from Image1. No objects, no ledge, no background, no face, no text, no other changes. Crisp pixel art, actual zero-alpha background.",
+      "generated_file": "exec-7407da88-6ea1-488a-901c-f989503558d7.png",
+      "transparent_background": true
+    },
+    {
+      "file": "assets/shadows.png",
+      "mode": "generate",
+      "prompt": "Use case: stylized-concept. Transparent retro horror game enemy atlas, EXACTLY THREE columns and ONE row of equal tall portrait cells. One complete full-body shadow creature per cell, each standing still and facing forward, centered with generous transparent padding. Three original distinct humanoid silhouettes: left is a thin impossibly long-armed faceless figure with slightly bowed head; middle is a hunched hooded silhouette with trailing ragged cloth; right is a tall crooked fragmented human shadow with elongated fingers and uneven shoulders. They must read as eerie shadows, not ordinary people: almost black charcoal bodies, dim cool-gray pixel rim details and faint pale slits where eyes might be, no bright glowing outlines. No weapons, no gore, no logos, no familiar copyrighted creatures. Detailed Doom-era pixel sprites, crisp deliberate pixel clusters, restrained muted palette. All heads and feet inside their cells. No floor, no cast shadow outside figures, no scenery, no lettering, no borders, actual zero-alpha transparent background and readable silhouettes.",
+      "generated_file": "exec-4f4c0329-8543-40e8-b5de-cc2188949342.png",
+      "transparent_background": true
+    }
+  ]
+}
